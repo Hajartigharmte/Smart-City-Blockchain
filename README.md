@@ -22,18 +22,19 @@ La vidéo complète de démonstration est disponible sur YouTube :
 - `frontend/` : Interface web développée avec React, Vite, `ethers.js` et `xlsx`.
 
 ## Installation et Lancement
-
 ### 1. Backend (Hardhat)
 
 ```bash
 cd backend
 npm install
 npx hardhat node
+```
 
 Dans un second terminal (depuis `backend/`) pour déployer le contrat :
 
 ```bash
 npx hardhat run scripts/deploy.js --network localhost
+```
 
 ### 2. Frontend (React + Vite)
 
@@ -41,4 +42,6 @@ npx hardhat run scripts/deploy.js --network localhost
 cd frontend
 npm install
 npm run dev
-Configurer **MetaMask** sur le réseau local `http://127.0.0.1:8545` (Chain ID : `31337`) afin d'interagir avec la DApp.
+```
+
+Configurer **MetaMask** sur le réseau local `[http://127.0.0.1:8545](http://127.0.0.1:8545)` (Chain ID : `31337`) afin d'interagir avec la DApp.
